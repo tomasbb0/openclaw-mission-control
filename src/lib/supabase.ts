@@ -114,6 +114,30 @@ export const HOLDING_AGENTS = [
     color: "#f97316",
     level: "holding" as const,
   },
+  {
+    id: "sandra",
+    name: "Sandra",
+    emoji: "💁‍♀️",
+    role: "Personal Secretary (WhatsApp + Voice)",
+    color: "#ec4899",
+    level: "holding" as const,
+  },
+  {
+    id: "bruno",
+    name: "Bruno",
+    emoji: "🕵️",
+    role: "Research & Job Discovery",
+    color: "#0ea5e9",
+    level: "holding" as const,
+  },
+  {
+    id: "mateus",
+    name: "Mateus",
+    emoji: "🖥️",
+    role: "Mac Agent",
+    color: "#84cc16",
+    level: "holding" as const,
+  },
 ] as const;
 
 export const SUBSIDIARY_AGENTS = [
