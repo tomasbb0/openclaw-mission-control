@@ -64,7 +64,7 @@ export interface DailyMetric {
   avg_duration_ms: number | null;
 }
 
-// Agent definitions — The Burnay Labs full org
+// Agent definitions — The Bytarc Labs full org
 export const HOLDING_AGENTS = [
   {
     id: "sage",
