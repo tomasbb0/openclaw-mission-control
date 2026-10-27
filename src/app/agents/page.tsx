@@ -44,7 +44,7 @@ export default function AgentsPage() {
       <div>
         <h1 className="text-2xl font-bold">AI Team</h1>
         <p className="text-sm text-[var(--muted)]">
-          The Bytarc Labs — 11 agents across holding + JobPilot AI
+          The BytArc Labs — 11 agents across holding + JobPilot AI
         </p>
       </div>
 
@@ -56,7 +56,7 @@ export default function AgentsPage() {
             <span className="text-2xl">👤</span>
             <p className="font-bold mt-1">Tomás Batalha</p>
             <p className="text-xs text-[var(--muted)]">
-              Founder & CEO — The Bytarc Labs
+              Founder & CEO — The BytArc Labs
             </p>
           </div>
           <div className="w-px h-6 bg-[var(--border)]" />
@@ -64,7 +64,7 @@ export default function AgentsPage() {
           {/* Holding Level */}
           <div className="w-full">
             <p className="text-xs font-semibold text-[var(--muted)] uppercase tracking-wider mb-3 text-center">
-              Holding — The Bytarc Labs
+              Holding — The BytArc Labs
             </p>
             <div className="grid grid-cols-3 md:grid-cols-6 gap-3 max-w-4xl mx-auto">
               {HOLDING_AGENTS.map((agent) => (
